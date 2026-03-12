@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login e Cadastro</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="containerPai">
+        <div class="card cadastro-active" id="card">
+            
+            <div class="form-container formLogin">
+                <form>
+                    <h2>Fazer Login</h2>
+                    <input type="email" placeholder="Email" required>
+                    <input type="password" placeholder="Senha" required>
+                    <button type="submit" class="btn-solid">Entrar</button>
+                </form>
+            </div>
+
+            <div class="form-container formCadastro">
+                <form>
+                    <h2>Cadastro</h2>
+                    <input type="text" placeholder="Nome" required>
+                    <input type="email" placeholder="Email" required>
+                    <input type="password" placeholder="Senha" required>
+                    <input type="password" placeholder="Confirme a sua senha" required>
+                    <button type="submit" class="btn-solid">Cadastrar</button>
+                </form>
+            </div>
+
+            <div class="overlay-container">
+                <div class="overlay">
+                    <div class="overlay-panel overlay-left">
+                        <h2>Já tem uma conta?</h2>
+                        <p>Acesse sua conta agora mesmo e continue de onde parou. É bom ter você de volta!</p>
+                        <button class="ghost" id="signIn">Faça Login</button>
+                    </div>
+                    <div class="overlay-panel overlay-right">
+                        <h2>Não tem uma conta?</h2>
+                        <p>Cadastre-se em poucos segundos e tenha acesso imediato a todas as nossas ferramentas.</p>
+                        <button class="ghost" id="signUp">Cadastre-se</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
